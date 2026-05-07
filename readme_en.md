@@ -15,4 +15,4 @@ The assignment was to create a system in C++ for managing users, books, and rese
 
 * The code and comments are in Spanish.
 * To run the tests correctly, Valgrind must be installed.
-* The use of functions such as swap() was not allowed in the assignment
+* The use of functions such as swap() were not allowed in the assignment
